@@ -1,0 +1,907 @@
+{
+  "kpis": {
+    "total_revenue": 1468417258.0,
+    "total_profit": 269550712.0,
+    "total_orders": 77703,
+    "avg_order_value": 18898.0,
+    "overall_margin_pct": 18.36,
+    "unique_customers": 6000,
+    "date_range": [
+      "2022-01-01",
+      "2024-12-31"
+    ]
+  },
+  "top_products_revenue": [
+    {
+      "Category": "Electronics",
+      "SubCategory": "Headphones",
+      "Revenue": 208719278.5,
+      "Profit": 27524372.86,
+      "Orders": 2524,
+      "MarginPct": 13.187269071553445
+    },
+    {
+      "Category": "Electronics",
+      "SubCategory": "Laptops",
+      "Revenue": 205490166.5,
+      "Profit": 27457713.02,
+      "Orders": 2467,
+      "MarginPct": 13.362056923536533
+    },
+    {
+      "Category": "Electronics",
+      "SubCategory": "Home Appliances",
+      "Revenue": 204984550.5,
+      "Profit": 27232806.74,
+      "Orders": 2546,
+      "MarginPct": 13.285297196092833
+    },
+    {
+      "Category": "Electronics",
+      "SubCategory": "Smart Watches",
+      "Revenue": 199495855.0,
+      "Profit": 26851388.81,
+      "Orders": 2424,
+      "MarginPct": 13.459622411703743
+    },
+    {
+      "Category": "Electronics",
+      "SubCategory": "Smartphones",
+      "Revenue": 198309142.0,
+      "Profit": 26665496.97,
+      "Orders": 2502,
+      "MarginPct": 13.446428490926554
+    },
+    {
+      "Category": "Home & Kitchen",
+      "SubCategory": "Storage & Organization",
+      "Revenue": 29439708.5,
+      "Profit": 8681800.3,
+      "Orders": 1766,
+      "MarginPct": 29.49010279772302
+    },
+    {
+      "Category": "Home & Kitchen",
+      "SubCategory": "Home Decor",
+      "Revenue": 29392974.0,
+      "Profit": 8738838.02,
+      "Orders": 1716,
+      "MarginPct": 29.731043956286968
+    },
+    {
+      "Category": "Home & Kitchen",
+      "SubCategory": "Bedding",
+      "Revenue": 29284561.0,
+      "Profit": 8643471.33,
+      "Orders": 1731,
+      "MarginPct": 29.515454679344522
+    },
+    {
+      "Category": "Home & Kitchen",
+      "SubCategory": "Furniture",
+      "Revenue": 28770085.0,
+      "Profit": 8514987.4,
+      "Orders": 1737,
+      "MarginPct": 29.596670986547313
+    },
+    {
+      "Category": "Home & Kitchen",
+      "SubCategory": "Cookware",
+      "Revenue": 27130367.5,
+      "Profit": 8054082.23,
+      "Orders": 1623,
+      "MarginPct": 29.68659466186737
+    }
+  ],
+  "top_products_profit": [
+    {
+      "Category": "Electronics",
+      "SubCategory": "Headphones",
+      "Revenue": 208719278.5,
+      "Profit": 27524372.86,
+      "Orders": 2524,
+      "MarginPct": 13.187269071553445
+    },
+    {
+      "Category": "Electronics",
+      "SubCategory": "Laptops",
+      "Revenue": 205490166.5,
+      "Profit": 27457713.02,
+      "Orders": 2467,
+      "MarginPct": 13.362056923536533
+    },
+    {
+      "Category": "Electronics",
+      "SubCategory": "Home Appliances",
+      "Revenue": 204984550.5,
+      "Profit": 27232806.74,
+      "Orders": 2546,
+      "MarginPct": 13.285297196092833
+    },
+    {
+      "Category": "Electronics",
+      "SubCategory": "Smart Watches",
+      "Revenue": 199495855.0,
+      "Profit": 26851388.81,
+      "Orders": 2424,
+      "MarginPct": 13.459622411703743
+    },
+    {
+      "Category": "Electronics",
+      "SubCategory": "Smartphones",
+      "Revenue": 198309142.0,
+      "Profit": 26665496.97,
+      "Orders": 2502,
+      "MarginPct": 13.446428490926554
+    },
+    {
+      "Category": "Home & Kitchen",
+      "SubCategory": "Home Decor",
+      "Revenue": 29392974.0,
+      "Profit": 8738838.02,
+      "Orders": 1716,
+      "MarginPct": 29.731043956286968
+    },
+    {
+      "Category": "Home & Kitchen",
+      "SubCategory": "Storage & Organization",
+      "Revenue": 29439708.5,
+      "Profit": 8681800.3,
+      "Orders": 1766,
+      "MarginPct": 29.49010279772302
+    },
+    {
+      "Category": "Home & Kitchen",
+      "SubCategory": "Bedding",
+      "Revenue": 29284561.0,
+      "Profit": 8643471.33,
+      "Orders": 1731,
+      "MarginPct": 29.515454679344522
+    },
+    {
+      "Category": "Home & Kitchen",
+      "SubCategory": "Furniture",
+      "Revenue": 28770085.0,
+      "Profit": 8514987.4,
+      "Orders": 1737,
+      "MarginPct": 29.596670986547313
+    },
+    {
+      "Category": "Home & Kitchen",
+      "SubCategory": "Cookware",
+      "Revenue": 27130367.5,
+      "Profit": 8054082.23,
+      "Orders": 1623,
+      "MarginPct": 29.68659466186737
+    }
+  ],
+  "city_performance": [
+    {
+      "City": "Karachi",
+      "Region": "Sindh",
+      "Revenue": 335796099.5,
+      "Profit": 61741882.31,
+      "Customers": 1364,
+      "Orders": 17734,
+      "MarginPct": 18.386718131012717
+    },
+    {
+      "City": "Lahore",
+      "Region": "Punjab",
+      "Revenue": 293777802.5,
+      "Profit": 53955462.56,
+      "Customers": 1214,
+      "Orders": 15895,
+      "MarginPct": 18.366078750963492
+    },
+    {
+      "City": "Islamabad",
+      "Region": "Islamabad Capital",
+      "Revenue": 178325444.5,
+      "Profit": 33001280.63,
+      "Customers": 764,
+      "Orders": 9639,
+      "MarginPct": 18.50620965646885
+    },
+    {
+      "City": "Rawalpindi",
+      "Region": "Punjab",
+      "Revenue": 140455690.0,
+      "Profit": 25473188.32,
+      "Customers": 554,
+      "Orders": 7276,
+      "MarginPct": 18.136102795123502
+    },
+    {
+      "City": "Faisalabad",
+      "Region": "Punjab",
+      "Revenue": 134549698.5,
+      "Profit": 24654588.05,
+      "Customers": 558,
+      "Orders": 7243,
+      "MarginPct": 18.32377799791205
+    },
+    {
+      "City": "Multan",
+      "Region": "Punjab",
+      "Revenue": 124106599.0,
+      "Profit": 22747866.56,
+      "Customers": 491,
+      "Orders": 6340,
+      "MarginPct": 18.329296542885682
+    },
+    {
+      "City": "Peshawar",
+      "Region": "KPK",
+      "Revenue": 99693742.5,
+      "Profit": 18085495.06,
+      "Customers": 402,
+      "Orders": 5173,
+      "MarginPct": 18.14105339660611
+    },
+    {
+      "City": "Quetta",
+      "Region": "Balochistan",
+      "Revenue": 59964337.5,
+      "Profit": 11207410.12,
+      "Customers": 234,
+      "Orders": 3076,
+      "MarginPct": 18.6901258101951
+    },
+    {
+      "City": "Sialkot",
+      "Region": "Punjab",
+      "Revenue": 58460607.5,
+      "Profit": 10689563.65,
+      "Customers": 241,
+      "Orders": 3075,
+      "MarginPct": 18.28507110535928
+    },
+    {
+      "City": "Hyderabad",
+      "Region": "Sindh",
+      "Revenue": 43287236.5,
+      "Profit": 7993974.62,
+      "Customers": 178,
+      "Orders": 2252,
+      "MarginPct": 18.46727873238108
+    }
+  ],
+  "top_customers": [
+    {
+      "CustomerID": "CUST4384",
+      "CustomerName": "Junaid Butt",
+      "City": "Multan",
+      "CustomerSegment": "Regular",
+      "LifetimeSpend": 1256806.5,
+      "Orders": 20,
+      "AvgOrderValue": 62840.325,
+      "LastPurchase": "2024-10-19"
+    },
+    {
+      "CustomerID": "CUST5050",
+      "CustomerName": "Noor Gill",
+      "City": "Quetta",
+      "CustomerSegment": "Regular",
+      "LifetimeSpend": 1173161.5,
+      "Orders": 25,
+      "AvgOrderValue": 46926.46,
+      "LastPurchase": "2024-11-23"
+    },
+    {
+      "CustomerID": "CUST6636",
+      "CustomerName": "Bilal Hashmi",
+      "City": "Multan",
+      "CustomerSegment": "New Customer",
+      "LifetimeSpend": 1081416.0,
+      "Orders": 19,
+      "AvgOrderValue": 56916.63157894737,
+      "LastPurchase": "2024-12-22"
+    },
+    {
+      "CustomerID": "CUST2599",
+      "CustomerName": "Sobia Anwar",
+      "City": "Peshawar",
+      "CustomerSegment": "Regular",
+      "LifetimeSpend": 1062715.0,
+      "Orders": 16,
+      "AvgOrderValue": 66419.6875,
+      "LastPurchase": "2024-12-18"
+    },
+    {
+      "CustomerID": "CUST4902",
+      "CustomerName": "Omar Cheema",
+      "City": "Multan",
+      "CustomerSegment": "Premium",
+      "LifetimeSpend": 1029301.0,
+      "Orders": 19,
+      "AvgOrderValue": 54173.73684210526,
+      "LastPurchase": "2024-11-22"
+    },
+    {
+      "CustomerID": "CUST5461",
+      "CustomerName": "Bilal Raza",
+      "City": "Karachi",
+      "CustomerSegment": "Premium",
+      "LifetimeSpend": 1015749.5,
+      "Orders": 19,
+      "AvgOrderValue": 53460.5,
+      "LastPurchase": "2024-12-01"
+    },
+    {
+      "CustomerID": "CUST4210",
+      "CustomerName": "Ali Baig",
+      "City": "Karachi",
+      "CustomerSegment": "Regular",
+      "LifetimeSpend": 980059.5,
+      "Orders": 25,
+      "AvgOrderValue": 39202.38,
+      "LastPurchase": "2024-12-26"
+    },
+    {
+      "CustomerID": "CUST3260",
+      "CustomerName": "Amna Raza",
+      "City": "Lahore",
+      "CustomerSegment": "New Customer",
+      "LifetimeSpend": 977692.5,
+      "Orders": 19,
+      "AvgOrderValue": 51457.5,
+      "LastPurchase": "2024-12-23"
+    },
+    {
+      "CustomerID": "CUST4803",
+      "CustomerName": "Hamza Mirza",
+      "City": "Karachi",
+      "CustomerSegment": "Regular",
+      "LifetimeSpend": 977288.0,
+      "Orders": 17,
+      "AvgOrderValue": 57487.529411764706,
+      "LastPurchase": "2024-11-30"
+    },
+    {
+      "CustomerID": "CUST2116",
+      "CustomerName": "Nida Mirza",
+      "City": "Multan",
+      "CustomerSegment": "Premium",
+      "LifetimeSpend": 976661.0,
+      "Orders": 17,
+      "AvgOrderValue": 57450.64705882353,
+      "LastPurchase": "2024-10-03"
+    },
+    {
+      "CustomerID": "CUST6136",
+      "CustomerName": "Zainab Iqbal",
+      "City": "Multan",
+      "CustomerSegment": "New Customer",
+      "LifetimeSpend": 969271.0,
+      "Orders": 20,
+      "AvgOrderValue": 48463.55,
+      "LastPurchase": "2024-12-19"
+    },
+    {
+      "CustomerID": "CUST4459",
+      "CustomerName": "Sara Chaudhry",
+      "City": "Karachi",
+      "CustomerSegment": "Regular",
+      "LifetimeSpend": 947253.0,
+      "Orders": 20,
+      "AvgOrderValue": 47362.65,
+      "LastPurchase": "2024-12-17"
+    },
+    {
+      "CustomerID": "CUST5667",
+      "CustomerName": "Kashif Farooq",
+      "City": "Peshawar",
+      "CustomerSegment": "Regular",
+      "LifetimeSpend": 925397.0,
+      "Orders": 13,
+      "AvgOrderValue": 71184.38461538461,
+      "LastPurchase": "2024-11-17"
+    },
+    {
+      "CustomerID": "CUST3860",
+      "CustomerName": "Junaid Cheema",
+      "City": "Faisalabad",
+      "CustomerSegment": "Regular",
+      "LifetimeSpend": 917970.5,
+      "Orders": 26,
+      "AvgOrderValue": 35306.557692307695,
+      "LastPurchase": "2024-11-23"
+    },
+    {
+      "CustomerID": "CUST6998",
+      "CustomerName": "Tariq Mirza",
+      "City": "Lahore",
+      "CustomerSegment": "Regular",
+      "LifetimeSpend": 909024.0,
+      "Orders": 16,
+      "AvgOrderValue": 56814.0,
+      "LastPurchase": "2024-10-22"
+    },
+    {
+      "CustomerID": "CUST3207",
+      "CustomerName": "Ahmed Cheema",
+      "City": "Multan",
+      "CustomerSegment": "Regular",
+      "LifetimeSpend": 901768.5,
+      "Orders": 13,
+      "AvgOrderValue": 69366.80769230769,
+      "LastPurchase": "2024-12-21"
+    },
+    {
+      "CustomerID": "CUST5937",
+      "CustomerName": "Amna Gill",
+      "City": "Multan",
+      "CustomerSegment": "Regular",
+      "LifetimeSpend": 898074.5,
+      "Orders": 14,
+      "AvgOrderValue": 64148.17857142857,
+      "LastPurchase": "2024-11-16"
+    },
+    {
+      "CustomerID": "CUST6300",
+      "CustomerName": "Asad Siddiqui",
+      "City": "Rawalpindi",
+      "CustomerSegment": "New Customer",
+      "LifetimeSpend": 882874.0,
+      "Orders": 22,
+      "AvgOrderValue": 40130.63636363636,
+      "LastPurchase": "2024-08-20"
+    },
+    {
+      "CustomerID": "CUST5229",
+      "CustomerName": "Ahmed Farooq",
+      "City": "Karachi",
+      "CustomerSegment": "Regular",
+      "LifetimeSpend": 879846.0,
+      "Orders": 18,
+      "AvgOrderValue": 48880.333333333336,
+      "LastPurchase": "2024-12-20"
+    },
+    {
+      "CustomerID": "CUST3276",
+      "CustomerName": "Bilal Siddiqui",
+      "City": "Peshawar",
+      "CustomerSegment": "New Customer",
+      "LifetimeSpend": 874890.5,
+      "Orders": 19,
+      "AvgOrderValue": 46046.86842105263,
+      "LastPurchase": "2024-10-08"
+    }
+  ],
+  "monthly_trend": [
+    {
+      "YearMonth": "2022-01",
+      "Revenue": 32242092.0,
+      "Profit": 5745859.69,
+      "Orders": 1664
+    },
+    {
+      "YearMonth": "2022-02",
+      "Revenue": 26665695.0,
+      "Profit": 4670946.89,
+      "Orders": 1479
+    },
+    {
+      "YearMonth": "2022-03",
+      "Revenue": 39787220.5,
+      "Profit": 7168196.37,
+      "Orders": 2093
+    },
+    {
+      "YearMonth": "2022-04",
+      "Revenue": 38034567.5,
+      "Profit": 7165923.42,
+      "Orders": 2197
+    },
+    {
+      "YearMonth": "2022-05",
+      "Revenue": 36108020.0,
+      "Profit": 6538512.16,
+      "Orders": 1929
+    },
+    {
+      "YearMonth": "2022-06",
+      "Revenue": 26994976.5,
+      "Profit": 5125732.61,
+      "Orders": 1538
+    },
+    {
+      "YearMonth": "2022-07",
+      "Revenue": 33277464.0,
+      "Profit": 6244943.17,
+      "Orders": 1743
+    },
+    {
+      "YearMonth": "2022-08",
+      "Revenue": 36521284.5,
+      "Profit": 6793662.29,
+      "Orders": 2000
+    },
+    {
+      "YearMonth": "2022-09",
+      "Revenue": 36401605.5,
+      "Profit": 6657976.27,
+      "Orders": 1884
+    },
+    {
+      "YearMonth": "2022-10",
+      "Revenue": 32258419.5,
+      "Profit": 5915667.63,
+      "Orders": 1796
+    },
+    {
+      "YearMonth": "2022-11",
+      "Revenue": 37758355.0,
+      "Profit": 6760377.84,
+      "Orders": 1990
+    },
+    {
+      "YearMonth": "2022-12",
+      "Revenue": 44485115.0,
+      "Profit": 8353115.09,
+      "Orders": 2332
+    },
+    {
+      "YearMonth": "2023-01",
+      "Revenue": 35600450.5,
+      "Profit": 6545240.43,
+      "Orders": 1981
+    },
+    {
+      "YearMonth": "2023-02",
+      "Revenue": 32008804.0,
+      "Profit": 6021477.03,
+      "Orders": 1691
+    },
+    {
+      "YearMonth": "2023-03",
+      "Revenue": 42673656.5,
+      "Profit": 7782897.0,
+      "Orders": 2462
+    },
+    {
+      "YearMonth": "2023-04",
+      "Revenue": 47089134.0,
+      "Profit": 8557738.1,
+      "Orders": 2451
+    },
+    {
+      "YearMonth": "2023-05",
+      "Revenue": 41229178.0,
+      "Profit": 7426231.89,
+      "Orders": 2145
+    },
+    {
+      "YearMonth": "2023-06",
+      "Revenue": 37936887.0,
+      "Profit": 6708134.68,
+      "Orders": 1864
+    },
+    {
+      "YearMonth": "2023-07",
+      "Revenue": 36501103.5,
+      "Profit": 6688839.03,
+      "Orders": 1938
+    },
+    {
+      "YearMonth": "2023-08",
+      "Revenue": 43319774.5,
+      "Profit": 7828415.3,
+      "Orders": 2228
+    },
+    {
+      "YearMonth": "2023-09",
+      "Revenue": 42761991.0,
+      "Profit": 7894151.72,
+      "Orders": 2158
+    },
+    {
+      "YearMonth": "2023-10",
+      "Revenue": 38162440.0,
+      "Profit": 7001919.07,
+      "Orders": 1984
+    },
+    {
+      "YearMonth": "2023-11",
+      "Revenue": 39164133.5,
+      "Profit": 7536726.11,
+      "Orders": 2145
+    },
+    {
+      "YearMonth": "2023-12",
+      "Revenue": 51784440.5,
+      "Profit": 9582538.83,
+      "Orders": 2681
+    },
+    {
+      "YearMonth": "2024-01",
+      "Revenue": 41731716.0,
+      "Profit": 7919498.9,
+      "Orders": 2190
+    },
+    {
+      "YearMonth": "2024-02",
+      "Revenue": 35591223.5,
+      "Profit": 6791271.34,
+      "Orders": 1991
+    },
+    {
+      "YearMonth": "2024-03",
+      "Revenue": 48359216.0,
+      "Profit": 8857638.27,
+      "Orders": 2675
+    },
+    {
+      "YearMonth": "2024-04",
+      "Revenue": 54562830.0,
+      "Profit": 10066744.26,
+      "Orders": 2805
+    },
+    {
+      "YearMonth": "2024-05",
+      "Revenue": 48475682.5,
+      "Profit": 8732285.23,
+      "Orders": 2462
+    },
+    {
+      "YearMonth": "2024-06",
+      "Revenue": 39476288.5,
+      "Profit": 7274396.67,
+      "Orders": 2063
+    },
+    {
+      "YearMonth": "2024-07",
+      "Revenue": 41031981.5,
+      "Profit": 7372736.96,
+      "Orders": 2161
+    },
+    {
+      "YearMonth": "2024-08",
+      "Revenue": 53826996.0,
+      "Profit": 9746849.42,
+      "Orders": 2684
+    },
+    {
+      "YearMonth": "2024-09",
+      "Revenue": 45587693.0,
+      "Profit": 8551409.79,
+      "Orders": 2457
+    },
+    {
+      "YearMonth": "2024-10",
+      "Revenue": 42278369.5,
+      "Profit": 7646811.5,
+      "Orders": 2235
+    },
+    {
+      "YearMonth": "2024-11",
+      "Revenue": 52997171.5,
+      "Profit": 9576286.7,
+      "Orders": 2611
+    },
+    {
+      "YearMonth": "2024-12",
+      "Revenue": 55731282.0,
+      "Profit": 10299560.22,
+      "Orders": 2996
+    }
+  ],
+  "yearly_growth": [
+    {
+      "Year": 2022,
+      "Revenue": 420534815.0,
+      "Profit": 77140913.43,
+      "YoY_Growth_Pct": NaN
+    },
+    {
+      "Year": 2023,
+      "Revenue": 488231993.0,
+      "Profit": 89574309.19,
+      "YoY_Growth_Pct": 16.097877175757723
+    },
+    {
+      "Year": 2024,
+      "Revenue": 559650450.0,
+      "Profit": 102835489.26,
+      "YoY_Growth_Pct": 14.627975639441559
+    }
+  ],
+  "seasonality": [
+    {
+      "MonthName": "Jan",
+      "Revenue": 109574258.5
+    },
+    {
+      "MonthName": "Feb",
+      "Revenue": 94265722.5
+    },
+    {
+      "MonthName": "Mar",
+      "Revenue": 130820093.0
+    },
+    {
+      "MonthName": "Apr",
+      "Revenue": 139686531.5
+    },
+    {
+      "MonthName": "May",
+      "Revenue": 125812880.5
+    },
+    {
+      "MonthName": "Jun",
+      "Revenue": 104408152.0
+    },
+    {
+      "MonthName": "Jul",
+      "Revenue": 110810549.0
+    },
+    {
+      "MonthName": "Aug",
+      "Revenue": 133668055.0
+    },
+    {
+      "MonthName": "Sep",
+      "Revenue": 124751289.5
+    },
+    {
+      "MonthName": "Oct",
+      "Revenue": 112699229.0
+    },
+    {
+      "MonthName": "Nov",
+      "Revenue": 129919660.0
+    },
+    {
+      "MonthName": "Dec",
+      "Revenue": 152000837.5
+    }
+  ],
+  "category_performance": [
+    {
+      "Category": "Electronics",
+      "Revenue": 1016998992.5,
+      "Profit": 135731778.4,
+      "MarginPct": 13.34630411642222
+    },
+    {
+      "Category": "Home & Kitchen",
+      "Revenue": 144017696.0,
+      "Profit": 42633179.28,
+      "MarginPct": 29.602736652584692
+    },
+    {
+      "Category": "Sports & Outdoors",
+      "Revenue": 110004823.0,
+      "Profit": 30826849.88,
+      "MarginPct": 28.023180292740435
+    },
+    {
+      "Category": "Clothing",
+      "Revenue": 77138341.0,
+      "Profit": 26196295.14,
+      "MarginPct": 33.96014848180362
+    },
+    {
+      "Category": "Groceries",
+      "Revenue": 40941722.0,
+      "Profit": 3801023.25,
+      "MarginPct": 9.2839848065013
+    },
+    {
+      "Category": "Beauty & Personal Care",
+      "Revenue": 38676949.0,
+      "Profit": 16491926.02,
+      "MarginPct": 42.640193827077724
+    },
+    {
+      "Category": "Toys & Baby",
+      "Revenue": 30910773.5,
+      "Profit": 10471019.54,
+      "MarginPct": 33.87498387900257
+    },
+    {
+      "Category": "Books & Stationery",
+      "Revenue": 9727961.0,
+      "Profit": 3398640.37,
+      "MarginPct": 34.936821498359215
+    }
+  ],
+  "segment_performance": [
+    {
+      "CustomerSegment": "New Customer",
+      "Revenue": 365911185.0,
+      "Customers": 1476,
+      "Orders": 19164,
+      "RevenuePerCustomer": 247907.3069105691
+    },
+    {
+      "CustomerSegment": "Premium",
+      "Revenue": 303950181.0,
+      "Customers": 1240,
+      "Orders": 16029,
+      "RevenuePerCustomer": 245121.11370967742
+    },
+    {
+      "CustomerSegment": "Regular",
+      "Revenue": 798555892.0,
+      "Customers": 3284,
+      "Orders": 42510,
+      "RevenuePerCustomer": 243165.61875761265
+    }
+  ],
+  "discount_analysis": [
+    {
+      "DiscountPct": 0.0,
+      "Revenue": 909511540.0,
+      "Profit": 197978458.93,
+      "Orders": 46532,
+      "AvgMargin": 28.515973523596664
+    },
+    {
+      "DiscountPct": 0.05,
+      "Revenue": 218502650.5,
+      "Profit": 38391218.4,
+      "Orders": 11666,
+      "AvgMargin": 24.76453883079033
+    },
+    {
+      "DiscountPct": 0.1,
+      "Revenue": 183305574.0,
+      "Profit": 24048076.0,
+      "Orders": 10268,
+      "AvgMargin": 20.723334631865992
+    },
+    {
+      "DiscountPct": 0.15,
+      "Revenue": 104399541.5,
+      "Profit": 8238991.51,
+      "Orders": 6132,
+      "AvgMargin": 15.784817351598173
+    },
+    {
+      "DiscountPct": 0.2,
+      "Revenue": 52697952.0,
+      "Profit": 893967.04,
+      "Orders": 3105,
+      "AvgMargin": 10.488718196457327
+    }
+  ],
+  "day_of_week": [
+    {
+      "DayOfWeek": "Monday",
+      "Revenue": 181492929.5,
+      "Orders": 9882
+    },
+    {
+      "DayOfWeek": "Tuesday",
+      "Revenue": 191121719.5,
+      "Orders": 9963
+    },
+    {
+      "DayOfWeek": "Wednesday",
+      "Revenue": 185205172.5,
+      "Orders": 9966
+    },
+    {
+      "DayOfWeek": "Thursday",
+      "Revenue": 188565900.0,
+      "Orders": 9978
+    },
+    {
+      "DayOfWeek": "Friday",
+      "Revenue": 244386101.0,
+      "Orders": 13173
+    },
+    {
+      "DayOfWeek": "Saturday",
+      "Revenue": 252888258.0,
+      "Orders": 13212
+    },
+    {
+      "DayOfWeek": "Sunday",
+      "Revenue": 224757177.5,
+      "Orders": 11529
+    }
+  ]
+}
